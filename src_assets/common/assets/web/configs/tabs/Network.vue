@@ -86,9 +86,9 @@ const effectivePort = computed(() => +config.value?.port ?? defaultMoonlightPort
           <td></td>
         </tr>
         <tr>
-          <!-- Video, Control, Audio -->
+          <!-- Video, Control, Audio, Microphone -->
           <td>{{ $t('config.port_udp') }}</td>
-          <td>{{+effectivePort + 9}} - {{+effectivePort + 11}}</td>
+          <td>{{+effectivePort + 9}} - {{+effectivePort + 12}}</td>
           <td></td>
         </tr>
         <!--            <tr>-->
